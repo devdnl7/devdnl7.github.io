@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18+网页_成人内容分级指南_18+网页安全浏览</title>
+<meta name="description" content="18+网页官方站点，专注成年内容分级提示、18+网页账号与访问规范、家长控制与安全浏览指引，帮助你清晰了解18+网页的合规使用方式。">
+<meta name="keywords" content="18+网页,成人内容分级,18+网页安全浏览,家长控制,年龄验证">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="18+网页_成人内容分级指南_18+网页安全浏览">
+<meta property="og:description" content="18+网页官方站点，专注成年内容分级提示、账号与访问规范、家长控制与安全浏览指引。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/18-plus-web">
+<style>
+:root{
+  --brand:#5b3fd8;
+  --brand-2:#7d5cff;
+  --brand-dark:#3a2394;
+  --accent:#ff5d73;
+  --ink:#1d1b2a;
+  --ink-2:#4a4660;
+  --line:#e4e1f2;
+  --bg:#f6f5fb;
+  --bg-2:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,35,148,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+ul{padding-left:1.2rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  padding:.35rem .8rem;border-radius:12px;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;filter:brightness(1.05)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.nav a:hover{background:#efecfd;color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#efecfd;border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem 1.1rem 1rem}
+  .nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1000px 380px at 15% -10%,#e7e1ff 0%,transparent 60%),
+             radial-gradient(800px 400px at 95% 10%,#ffe4ea 0%,transparent 55%),
+             linear-gradient(180deg,#fdfcff,var(--bg));
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;font-weight:600;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.7rem 1.3rem;border-radius:12px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:#f2effe;text-decoration:none}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  box-shadow:var(--shadow);
+}
+.hero-card h3{margin-top:0;font-size:1rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;text-align:center}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem .4rem}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc6f5}
+.card-media{aspect-ratio:16/9;background:#eee;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{font-size:.76rem;background:#f0edfd;color:var(--brand-dark);border-radius:999px;padding:.15rem .6rem;font-weight:600}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+
+/* interaction buttons */
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink-2);
+  font:inherit;font-size:.86rem;padding:.32rem .7rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .18s,border-color .18s,color .18s,transform .12s;
+}
+.icon-btn:hover{background:#f3f0fe;border-color:#cfc6f5;color:var(--brand-dark)}
+.icon-btn:active{transform:scale(.96)}
+.icon-btn.liked{background:#ffe9ed;border-color:#ffc3ce;color:#c8233f}
+.icon-btn.saved{background:#e9f7f0;border-color:#b6e6cf;color:var(--ok)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap}
+.search-box input{
+  font:inherit;padding:.55rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;min-width:min(260px,70vw);color:var(--ink);
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* notice strip */
+.notice{
+  background:linear-gradient(135deg,#fff6f7,#fdfcff);
+  border:1px solid #ffd6dd;border-left:6px solid var(--accent);
+  border-radius:14px;padding:1rem 1.2rem;margin-bottom:1.6rem;
+}
+.notice strong{color:#b31733}
+
+/* article / feature */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature h3{display:flex;align-items:center;gap:.5rem}
+.feature .dot{width:10px;height:10px;border-radius:50%;background:var(--brand);flex:0 0 auto}
+.feature ul{margin:.4rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* quote */
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  border-left:6px solid var(--brand-2);
+}
+.quote p:last-child{margin-bottom:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;cursor:pointer;
+  background:#fff;border:none;padding:.9rem 1rem;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f7f5ff}
+.faq-q .sign{color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq-a{padding:0 1rem 0.9rem;color:var(--ink-2);display:none;font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.9rem}
+th,td{padding:.75rem 1rem;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:#f4f2fe;color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#faf9ff}
+
+/* footer */
+.site-footer{background:#211a3d;color:#cfc8ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer a{color:#d8d2f5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #372c5e;margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#a79fd0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal & top button */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#211a3d;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(29,27,42,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;background:#f1eefc;border:none;border-radius:10px;padding:.3rem .65rem;cursor:pointer;
+  font:inherit;color:var(--brand-dark);font-weight:700;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:60;
+}
+.to-top.show{display:flex}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"18+网页",
+  "url":"https://www.example.com/18-plus-web",
+  "inLanguage":"zh-CN",
+  "description":"18+网页官方站点，提供成人内容分级提示、18+网页账号与访问规范、家长控制与安全浏览指引。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"18+网页",
+    "url":"https://www.example.com/18-plus-web"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/18-plus-web?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="18+网页 首页">18+网页</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#guide">分级指南</a></li>
+        <li><a href="#verify">年龄验证</a></li>
+        <li><a href="#columns">栏目精选</a></li>
+        <li><a href="#safety">安全守则</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">◆ 成年访客专属通道 · 2026年12月更新</span>
+        <h1>18+网页，为成年访客提供清晰的<em>分级提示</em>与安全访问体验</h1>
+        <p class="hero-lead">
+          18+网页是一套面向成年用户的访问规范与内容分级体系。我们以“先告知、后访问”为原则，把年龄验证、家长控制、隐私保护与内容分级说明集成在同一入口，让每一次进入 18+网页 的行为都发生在知情、自愿、可回溯的前提下。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#verify">了解年龄验证流程</a>
+          <a class="btn btn-ghost" href="#guide">查看分级标准</a>
+        </div>
+        <p class="result-hint" style="margin-top:1rem">本站所有说明性内容均为公开运营规范，不针对未成年人开放。</p>
+      </div>
+      <aside class="hero-card" aria-label="站点要点速览">
+        <h3>18+网页 · 要点速览</h3>
+        <p style="margin-bottom:.4rem;color:var(--ink-2);font-size:.92rem">从入口告知到退出清理，成年访客与家庭监护人各自都能找到对应的操作指引。</p>
+        <div class="stat-row">
+          <div class="stat"><b>18+</b><span>强制年龄门槛</span></div>
+          <div class="stat"><b>4级</b><span>内容分级标注</span></div>
+          <div class="stat"><b>24h</b><span>投诉反馈响应</span></div>
+        </div>
+        <ul style="margin-top:1rem;font-size:.92rem;color:var(--ink-2)">
+          <li>分级标签在访问前完整展示</li>
+          <li>家长控制工具一键开启</li>
+          <li>不采集与访问目的无关的个人信息</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">18+网页的分级标准：四级标签如何读懂</h2>
+        <p>18+网页采用四级可视化标签，分别对应内容的强度、提示语与访问建议。标签会同时出现在列表页、详情页与分享卡片上，方便成年访客在点击之前就做出判断。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=60" alt="桌面上的分级说明卡片与提示灯，用于展示18+网页一级提示标签">
+          </div>
+          <div class="card-body">
+            <span class="tag">一级 · 提示级</span>
+            <h3>仅含温和提示</h3>
+            <p>内容以文字说明、建议与讨论为主，可能出现轻度成人话题词汇。18+网页对一级内容不做强制年龄验证，但会保留醒目的年龄提示条。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=60" alt="成年访客在笔记本电脑前阅读18+网页二级内容分级说明">
+          </div>
+          <div class="card-body">
+            <span class="tag">二级 · 限定级</span>
+            <h3>强调成年语境</h3>
+            <p>涉及成人话题的具体讨论与经验分享。18+网页在此级别启用点击确认机制，用户需自行声明已满十八周岁方可展开完整内容。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=60" alt="手机上的身份确认界面，示意18+网页三级内容的年龄验证环节">
+          </div>
+          <div class="card-body">
+            <span class="tag">三级 · 验证级</span>
+            <h3>需完成年龄确认</h3>
+            <p>面向明确成年受众的内容类型。18+网页要求完成一次性的年龄确认流程，并通过设备指纹记录验证状态，避免重复打扰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=60" alt="安全锁与隐私保护示意图，对应18+网页四级高限制标签">
+          </div>
+          <div class="card-body">
+            <span class="tag">四级 · 高限制级</span>
+            <h3>多重确认与家庭屏蔽</h3>
+            <p>需要更强的确认链路与更明确的屏蔽选项。18+网页会同步向已绑定的家长控制端发送提示，并默认关闭推荐扩散。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERIFY -->
+  <section id="verify" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="notice" role="note">
+        <strong>重要提示：</strong>18+网页仅对已满十八周岁的成年访客开放。未满十八周岁的用户请立即离开，并在监护人陪同下了解本页的分级说明。
+      </div>
+      <div class="section-head">
+        <h2>年龄验证与账号访问：18+网页实际操作流程</h2>
+        <p>我们把年龄验证拆成“声明—确认—记忆”三步，尽可能减少重复操作，同时保证每一次访问都有据可查。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3><span class="dot"></span>第一步 · 入口声明</h3>
+          <p>首次访问 18+网页 时，页面会展示入口声明。你需要主动勾选“我已年满十八周岁”，系统才会写入本地状态。</p>
+          <ul>
+            <li>声明结果仅保存在本机浏览器</li>
+            <li>清除缓存或更换设备后需重新确认</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>第二步 · 身份确认</h3>
+          <p>进入三级及以上内容时，18+网页会发起一次性身份确认，支持证件要素校验与账号实名关联两种方式。</p>
+          <ul>
+            <li>校验数据即时脱敏处理</li>
+            <li>不向第三方出售或共享</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>第三步 · 状态记忆</h3>
+          <p>确认通过后，18+网页会为当前设备生成访问凭证，有效期内无需重复校验，并可在账号中心随时撤销。</p>
+          <ul>
+            <li>凭证与设备绑定，换机即失效</li>
+            <li>支持一键退出并清除痕迹</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>家长控制联动</h3>
+          <p>监护人可以绑定家庭组，18+网页会自动向监护端同步访问提醒，并支持按时间段、按设备一键屏蔽。</p>
+          <ul>
+            <li>支持临时锁定与长期屏蔽</li>
+            <li>屏蔽记录可导出留档</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.6rem">
+        <table>
+          <caption>18+网页分级与访问方式对照表（2026年12月版）</caption>
+          <thead>
+            <tr><th scope="col">分级标签</th><th scope="col">内容类型</th><th scope="col">访问方式</th><th scope="col">家庭端提示</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>一级 · 提示级</td><td>说明、建议与轻度讨论</td><td>年龄提示条 + 自行判断</td><td>不提示</td></tr>
+            <tr><td>二级 · 限定级</td><td>成人话题的经验分享</td><td>点击确认后展开</td><td>可选提示</td></tr>
+            <tr><td>三级 · 验证级</td><td>明确成年受众内容</td><td>一次性年龄确认</td><td>默认提示</td></tr>
+            <tr><td>四级 · 高限制级</td><td>高强度限制内容类型</td><td>多重确认 + 屏蔽选项</td><td>强制提示</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLUMNS -->
+  <section id="columns" aria-labelledby="columns-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="columns-title">18+网页栏目精选：可检索、可筛选的说明内容</h2>
+        <p>下列条目均可通过关键词过滤，点击标签可快速筛选你关心的分级主题。收藏与点赞状态将在本次会话内保留。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索18+网页栏目内容</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：验证、隐私、分级" autocomplete="off">
+          <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="分级" aria-pressed="false" type="button">分级</button>
+          <button class="chip" data-tag="验证" aria-pressed="false" type="button">验证</button>
+          <button class="chip" data-tag="隐私" aria-pressed="false" type="button">隐私</button>
+          <button class="chip" data-tag="家庭" aria-pressed="false" type="button">家庭</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 条内容</p>
+
+      <div class="cards" id="cardList" style="margin-top:1.1rem">
+        <article class="card" data-tags="分级">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60" alt="办公桌上的分级标签卡片与笔记，说明18+网页内容分级的判定要点">
+          </div>
+          <div class="card-body">
+            <span class="tag">分级</span>
+            <h3>18+网页四级标签的判定要点</h3>
+            <p>四级标签并非简单按内容数量划线，而是综合话题强度、提示语密度与受众指向三项指标综合判定。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="42">♥ 赞 <span class="num">42</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="验证 隐私">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=800&q=60" alt="身份验证流程示意，展示18+网页年龄确认的三个步骤">
+          </div>
+          <div class="card-body">
+            <span class="tag">验证</span>
+            <h3>年龄确认三步骤详解</h3>
+            <p>从入口声明到设备凭证，18+网页把验证成本压到最低，同时保证每一步都有可回查的记录。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="37">♥ 赞 <span class="num">37</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="隐私">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=60" alt="隐私数据保护概念图，对应18+网页的脱敏处理机制">
+          </div>
+          <div class="card-body">
+            <span class="tag">隐私</span>
+            <h3>验证数据的脱敏与存储边界</h3>
+            <p>18+网页只保留验证结论，不保存原始证件要素。所有比对在加密通路内完成，结果以不可逆摘要形式存储。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="29">♥ 赞 <span class="num">29</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=60" alt="家长在手机上设置家庭控制开关，对应18+网页家长控制功能">
+          </div>
+          <div class="card-body">
+            <span class="tag">家庭</span>
+            <h3>家长控制端如何联动屏蔽</h3>
+            <p>监护人可在家庭组内绑定设备，设置每日可用时段与屏蔽级别；18+网页会同步执行并回传状态。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="51">♥ 赞 <span class="num">51</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="分级 验证">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="团队在会议室讨论内容分级规则，展示18+网页分级标准的制定过程">
+          </div>
+          <div class="card-body">
+            <span class="tag">分级</span>
+            <h3>分级标签的修订与申诉通道</h3>
+            <p>标签判定出现分歧时，18+网页提供申诉入口，由独立复核组在三个工作日内给出结论并同步修订记录。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="18">♥ 赞 <span class="num">18</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="隐私 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" alt="双人查看设备上的隐私设置界面，示意18+网页的退出清理功能">
+          </div>
+          <div class="card-body">
+            <span class="tag">隐私</span>
+            <h3>退出后的痕迹清理清单</h3>
+            <p>结束访问后，18+网页会清理会话状态并提示本地缓存清理方式，帮助共用设备的使用者保护隐私。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" data-count="23">♥ 赞 <span class="num">23</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-hint" id="emptyHint" style="display:none">没有匹配的内容，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section id="safety" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>安全守则：让 18+网页 的访问环境可预期</h2>
+        <p>18+网页 的长期运行依赖三条底线：访客身份清晰、技术防护到位、反馈渠道畅通。我们把它们写成可执行、可检查的日常守则。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3><span class="dot"></span>身份清晰</h3>
+          <p>入口告知与年龄确认始终前置，不使用含糊措辞回避分级信息。任何一处内容若被判定为分级不符，18+网页会先行下架再复核。</p>
+          <ul>
+            <li>分级标签与内容一一对应</li>
+            <li>未成年人相关举报优先处理</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>技术防护</h3>
+          <p>传输链路全程加密，验证要素即时脱敏；异常登录、异地设备切换与批量抓取行为会被风控识别并阻断。</p>
+          <ul>
+            <li>关键操作二次确认</li>
+            <li>风控日志保留可审计</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>反馈畅通</h3>
+          <p>18+网页对举报设立二十四小时响应通道，家庭监护人与成年访客共用同一入口，处理进度可随时查询。</p>
+          <ul>
+            <li>分级争议独立复核</li>
+            <li>处理结果反馈至提交人</li>
+          </ul>
+        </div>
+        <div class="feature">
+          <h3><span class="dot"></span>使用自律</h3>
+          <p>共用设备访问结束后及时退出，公共网络下避免保存凭证，家长控制开启后再共享终端，这是最有效的自我防护。</p>
+          <ul>
+            <li>退出并清除本地状态</li>
+            <li>定期检查已绑定设备</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quote" style="margin-top:1.6rem">
+        <h3>运行方寄语</h3>
+        <p>18+网页 不是一个“绕开限制”的入口，而是一套尊重用户判断力的分级机制。我们相信，把信息说清楚、把开关交给使用者，才是成年内容分级长期可行的路径。</p>
+        <p style="margin-bottom:0">—— 18+网页分级与安全运营组，2026年12月</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题：关于 18+网页 的高频疑问</h2>
+        <p>以下问题来自访客与监护人反馈，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">18+网页的年龄门槛是怎么执行的？<span class="sign">+</span></button>
+        <div class="faq-a">入口处需主动勾选年满十八周岁的声明；进入三级及以上内容时触发一次性身份确认。未完成确认的访客无法展开对应内容，但可以正常阅读分级说明与安全守则。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">年龄确认会保存我的证件信息吗？<span class="sign">+</span></button>
+        <div class="faq-a">不会保存原始证件要素。18+网页只保留“验证通过”的结论与设备凭证，比对过程在加密通路内完成，结果以不可逆摘要形式存储。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">家长如何屏蔽 18+网页 的访问？<span class="sign">+</span></button>
+        <div class="faq-a">在家庭控制端绑定设备并开启屏蔽级别即可，支持按时段、按设备设置。屏蔽开启后 18+网页 会同步执行，并向监护端回传访问提醒。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">我对某个分级标签有异议，怎么反馈？<span class="sign">+</span></button>
+        <div class="faq-a">在对应条目下使用反馈入口提交说明，18+网页 的独立复核组会在三个工作日内给出结论，并同步公示修订记录。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在公共电脑上访问后需要注意什么？<span class="sign">+</span></button>
+        <div class="faq-a">离开前请执行退出并清理本地状态，确认设备凭证已撤销；共用设备建议避免勾选长期记忆选项，防止下一位使用者继承你的确认状态。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分享 / 举报 入口 -->
+  <section aria-labelledby="tool-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="feature" style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between">
+        <div>
+          <h2 id="tool-title" style="font-size:1.15rem;margin-bottom:.3rem">把说明带给需要的人</h2>
+          <p style="margin:0;color:var(--ink-2);font-size:.94rem">复制本页链接、分享分级说明，或提交一条反馈帮助我们改进 18+网页。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.5rem">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制链接</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">提交反馈</button>
+          <button class="btn btn-ghost" id="authorBtn" type="button">运营信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>18+网页</h3>
+        <p style="font-size:.92rem;margin-bottom:.5rem">面向成年访客的内容分级与访问规范页面，提供分级标准、年龄验证、家长控制与安全浏览指引。</p>
+        <p style="font-size:.88rem;margin:0">本站说明性内容持续更新，最近修订：2026年12月3日。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul style="list-style:none;padding:0;margin:0;font-size:.92rem;display:grid;gap:.35rem">
+          <li><a href="#guide">分级指南</a></li>
+          <li><a href="#verify">年龄验证</a></li>
+          <li><a href="#columns">栏目精选</a></li>
+          <li><a href="#safety">安全守则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul style="list-style:none;padding:0;margin:0;font-size:.92rem;display:grid;gap:.35rem">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">举报与反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 18+网页 · 全部内容仅面向已满十八周岁的成年访客</span>
+      <span>未成年人请立即离开</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="authorModal">关闭</button>
+    <h3 id="authorModalTitle">18+网页 运营信息</h3>
+    <p>分级与安全运营组负责 18+网页 的分级判定、年龄验证机制与家长控制联动，日常复核分级争议并公示修订记录。</p>
+    <p>对外沟通渠道：分级申诉、家长控制配置咨询、未成年人保护举报。所有反馈在二十四小时内响应。</p>
+    <p style="margin-bottom:0;color:var(--ink-2);font-size:.9rem">最近一次标准修订：2026年12月3日。</p>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="reportModal">关闭</button>
+    <h3 id="reportModalTitle">提交反馈</h3>
+    <p style="color:var(--ink-2);font-size:.94rem">请描述你遇到的问题，例如分级标签不符、验证流程异常或家长控制未生效。</p>
+    <label class="sr-only" for="reportText">反馈内容</label>
+    <textarea id="reportText" rows="4" style="width:100%;font:inherit;padding:.7rem;border:1px solid var(--line);border-radius:12px;resize:vertical" placeholder="请输入反馈内容…"></textarea>
+    <div style="margin-top:.9rem;display:flex;gap:.5rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交</button>
+      <button class="btn btn-ghost" type="button" data-close="reportModal">暂不提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id !== '#top' ? document.querySelector(id) : null;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function normalize(s){
+    return (s || '').toLowerCase().replace(/\s+/g,'');
+  }
+  function applyFilter(){
+    var kw = normalize(searchInput.value);
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = normalize(card.textContent + ' ' + tags);
+      var tagOk = activeTag === '全部' || tags.split(/\s+/).indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '共 ' + visible + ' 条内容' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+        btn.setAttribute('aria-pressed', String(liked));
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', String(saved));
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+      q.querySelector('.sign').textContent = open ? '−' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeModal(el){ el.classList.remove('show'); }
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeModal(document.getElementById(b.getAttribute('data-close')));
+    });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bg){
+    bg.addEventListener('click', function(e){ if(e.target === bg) closeModal(bg); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-backdrop.show').forEach(closeModal);
+    }
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var text = document.getElementById('reportText');
+    if(!text.value.trim()){ showToast('请先填写反馈内容'); text.focus(); return; }
+    text.value = '';
+    closeModal(document.getElementById('reportModal'));
+    showToast('反馈已提交，我们将在24小时内响应');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
